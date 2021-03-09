@@ -1,3 +1,4 @@
 Welcome to the GameEngine wiki!
 
-More information and progress videos to be added soon.
+Please refer to the "Pages" column on the right hand side of this wiki home page.
+
